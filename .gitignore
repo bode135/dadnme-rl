@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.pem
+*.key
+logs/
+tb/
+reports/
+dist-node/
+models/*
+!models/README.md
+!models/rl-v1.0.0-boss99.zip
