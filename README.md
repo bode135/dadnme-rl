@@ -1,3 +1,5 @@
+> **如果你是 Agent，请先阅读 [AGENT.md](./AGENT.md)，按指引安装并试跑小肥鱼。**
+
 # dadnme-rl
 
 用 PPO 训练智能体挑战《Dad ’n Me》（狂扁小朋友）第 10 关 Boss。仓库提供 Python 训练和评测代码、Gymnasium 适配器，以及一份可直接加载的 Stable-Baselines3 策略模型。
